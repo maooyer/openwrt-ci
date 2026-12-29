@@ -4,9 +4,10 @@
 name: Auto-Clean
 
 on:
-  #自动清理：每天早上5点
+  #自动清理：每月1日早上5点
   schedule:
-    - cron: 13 13 * * *
+    - cron: 7 5 1 * *
+      timezone: Asia/Singapore
   #手动清理
   workflow_dispatch:
 
